@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | THREADS.</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">THREADS<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="products.html">Shop</a>
+                <a href="products.html?category=Men">Men</a>
+                <a href="products.html?category=Women">Women</a>
+                <a href="history.html">My Orders</a>
+            </nav>
+
+            <a href="cart.html" class="cart-link">
+                Bag <span id="cartCount">0</span>
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <section class="page-header">
+            <div class="container">
+                <span class="eyebrow">FINAL STEP</span>
+                <h1>Checkout</h1>
+                <p>Complete your information to place your order.</p>
+            </div>
+        </section>
+
+
+        <section class="checkout-section section-padding">
+            <div class="container checkout-layout">
+
+                <!-- CHECKOUT FORM -->
+                <div class="checkout-form-wrapper">
+
+                    <form id="checkoutForm">
+
+                        <div class="form-section">
+
+                            <h2>01. Customer Information</h2>
+
+                            <div class="form-group">
+                                <label for="customerName">Full Name</label>
+
+                                <input
+                                    type="text"
+                                    id="customerName"
+                                    name="customerName"
+                                    placeholder="Enter your full name"
+                                    minlength="3"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="customerEmail">Email Address</label>
+
+                                    <input
+                                        type="email"
+                                        id="customerEmail"
+                                        name="customerEmail"
+                                        placeholder="example@email.com"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="customerPhone">Phone Number</label>
+
+                                    <input
+                                        type="tel"
+                                        id="customerPhone"
+                                        name="customerPhone"
+                                        placeholder="08xxxxxxxxxx"
+                                        required
+                                    >
+                                </div>
+
+                            </div>
+
+                            <div class="form-group">
+                                <label for="customerAddress">Shipping Address</label>
+
+                                <textarea
+                                    id="customerAddress"
+                                    name="customerAddress"
+                                    rows="4"
+                                    minlength="10"
+                                    placeholder="Enter your complete shipping address"
+                                    required
+                                ></textarea>
+                            </div>
+
+                        </div>
+
+
+                        <!-- PAYMENT METHOD -->
+                        <div class="form-section">
+
+                            <h2>02. Payment Method</h2>
+
+                            <div class="payment-options">
+
+                                <label class="payment-option">
+
+                                    <input
+                                        type="radio"
+                                        name="payment"
+                                        value="Bank Transfer"
+                                        required
+                                    >
+
+                                    <div>
+                                        <strong>Bank Transfer</strong>
+                                        <p>Payment through bank transfer.</p>
+                                    </div>
+
+                                </label>
+
+
+                                <label class="payment-option">
+
+                                    <input
+                                        type="radio"
+                                        name="payment"
+                                        value="E-Wallet"
+                                    >
+
+                                    <div>
+                                        <strong>E-Wallet</strong>
+                                        <p>Payment through digital wallet.</p>
+                                    </div>
+
+                                </label>
+
+
+                                <label class="payment-option">
+
+                                    <input
+                                        type="radio"
+                                        name="payment"
+                                        value="Cash on Delivery"
+                                    >
+
+                                    <div>
+                                        <strong>Cash on Delivery</strong>
+                                        <p>Pay when your order arrives.</p>
+                                    </div>
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+
+                        <button type="submit" class="btn btn-dark btn-block">
+                            Place Order
+                        </button>
+
+                        <a href="cart.html" class="back-link">
+                            ← Back to Shopping Bag
+                        </a>
+
+                    </form>
+
+                </div>
+
+
+                <!-- ORDER SUMMARY -->
+                <aside class="order-summary checkout-summary">
+
+                    <h2>Your Order</h2>
+
+                    <div id="checkoutItems">
+                        <!-- Checkout items loaded by JavaScript -->
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <strong id="checkoutSubtotal">Rp 0</strong>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <strong>Rp 15.000</strong>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-row summary-total">
+                        <span>Total</span>
+                        <strong id="checkoutTotal">Rp 0</strong>
+                    </div>
+
+                    <p class="secure-note">
+                        Please review your order before placing it.
+                    </p>
+
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo footer-logo">THREADS<span>.</span></a>
+                <p>Everyday fashion, made simple.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Shop</a>
+                <a href="cart.html">Shopping Bag</a>
+                <a href="history.html">My Orders</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 THREADS. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>`

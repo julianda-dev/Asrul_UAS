@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Bag | THREADS.</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">THREADS<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="products.html">Shop</a>
+                <a href="products.html?category=Men">Men</a>
+                <a href="products.html?category=Women">Women</a>
+                <a href="history.html">My Orders</a>
+            </nav>
+
+            <a href="cart.html" class="cart-link active">
+                Bag <span id="cartCount">0</span>
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <section class="page-header">
+            <div class="container">
+                <span class="eyebrow">YOUR SELECTION</span>
+                <h1>Shopping Bag</h1>
+                <p>Review your selected products before checkout.</p>
+            </div>
+        </section>
+
+
+        <section class="cart-section section-padding">
+            <div class="container cart-layout">
+
+                <!-- CART ITEMS -->
+                <div class="cart-main">
+
+                    <div class="cart-heading">
+                        <h2>Your Items</h2>
+                        <a href="products.html" class="text-link">
+                            Continue Shopping →
+                        </a>
+                    </div>
+
+                    <div id="cartItems">
+                        <!-- Cart items loaded by JavaScript -->
+                    </div>
+
+                </div>
+
+
+                <!-- ORDER SUMMARY -->
+                <aside class="order-summary">
+
+                    <h2>Order Summary</h2>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <strong id="subtotal">Rp 0</strong>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <strong>Rp 15.000</strong>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-row summary-total">
+                        <span>Total</span>
+                        <strong id="grandTotal">Rp 0</strong>
+                    </div>
+
+                    <a
+                        href="checkout.html"
+                        id="checkoutBtn"
+                        class="btn btn-dark btn-block"
+                    >
+                        Proceed to Checkout
+                    </a>
+
+                    <p class="secure-note">
+                        Secure and convenient shopping experience.
+                    </p>
+
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo footer-logo">THREADS<span>.</span></a>
+                <p>Everyday fashion, made simple.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Shop</a>
+                <a href="cart.html">Shopping Bag</a>
+                <a href="history.html">My Orders</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 THREADS. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
